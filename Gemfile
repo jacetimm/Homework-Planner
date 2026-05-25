@@ -68,7 +68,7 @@ group :test do
   gem "ostruct"
 end
 
-gem "google-apis-calendar_v3", "~> 0.53.0"
+gem "google-apis-calendar_v3", "~> 0.54.0"
 
 gem "oauth2", "~> 2.0"
 gem "rack-attack"
